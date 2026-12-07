@@ -1,0 +1,4 @@
+openpyxl
+
+# Apenas para rodar os testes (tests/)
+pytest
